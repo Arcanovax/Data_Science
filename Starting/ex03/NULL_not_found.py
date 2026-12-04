@@ -6,9 +6,9 @@ def NULL_not_found(object: Any) -> int:
         print(f"Nothing: {object} {type(object)}")
     elif isinstance(object, float):
         print(f"Cheese: {object} {type(object)}")
-    elif object==0 and not isinstance(object, bool):
+    elif object == 0 and not isinstance(object, bool):
         print(f"Zero: {object} {type(object)}")
-    elif  isinstance(object, str) and len(object)==0:
+    elif isinstance(object, str) and len(object) == 0:
         print(f"Empty: {object} {type(object)}")
     elif object is False:
         print(f"Fake: {object} {type(object)}")
